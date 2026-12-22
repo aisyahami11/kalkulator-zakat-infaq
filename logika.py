@@ -253,3 +253,5 @@ if __name__ == "__main__":
     infaq.catat("2026-11-18", "Pak Budi", 100_000)
     infaq.catat("2026-11-24", "Bu Siti", 75_000)
     print(infaq.rekap_per_pekan(), format_rupiah(infaq.total_keseluruhan()))
+
+# dicek oleh Wahid
