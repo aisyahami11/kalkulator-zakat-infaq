@@ -218,3 +218,4 @@ st.caption(
     "Aplikasi ini hanya alat bantu perhitungan, bukan pengganti fatwa atau "
     "konsultasi dengan amil."
 )
+# Update UI oleh Ami
